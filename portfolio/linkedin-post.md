@@ -8,7 +8,7 @@ HR & Payroll Management — Concept / Architecture Study.
 
 Freeze an approved payroll snapshot. The study explains how to approved amounts remain stable after an adjustment or schedule correction and examines this trade-off: A deterministic calculation model supports recomputation for audit, but approval freezes the employee-facing value. Jurisdiction-specific statutory rules require confirmation.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-hr-payroll-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-hr-payroll-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Freeze an approved payroll snapshot. The study explains how to approved amounts 
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-hr-payroll-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-hr-payroll-case-study/)
