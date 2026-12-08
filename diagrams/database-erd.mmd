@@ -1,0 +1,32 @@
+erDiagram
+    PAYROLL_RUN ||--o{ EMPLOYEE_SNAPSHOT : relates_to
+    PAYROLL_RUN ||--o{ PAYROLL_LINE : relates_to
+    PAYROLL_RUN ||--o{ PAYSLIP_ISSUE : relates_to
+    PAYROLL_RUN {
+        uuid id PK
+        string tenant_id
+        string pay_group
+        string period
+        string status
+    }
+    EMPLOYEE_SNAPSHOT {
+        uuid id PK
+        string payroll_run_id
+        string employee_id
+        int salary_version
+        int attendance_version
+    }
+    PAYROLL_LINE {
+        uuid id PK
+        string payroll_run_id
+        string employee_id
+        string component
+        int amount_paisa
+    }
+    PAYSLIP_ISSUE {
+        uuid id PK
+        string payroll_run_id
+        string employee_id
+        int issue_version
+        string issued_at
+    }

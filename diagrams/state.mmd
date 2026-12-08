@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Calculated
+    Calculated --> Reviewed
+    Reviewed --> Approved
+    Approved --> Released
+    Reviewed --> ReturnedForCorrection
+    Released --> AdjustmentRecorded

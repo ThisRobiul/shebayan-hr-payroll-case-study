@@ -1,0 +1,9 @@
+{
+  "example": "synthetic",
+  "record": {
+    "id": "synthetic-101",
+    "entity": "payroll_run",
+    "state": "APPROVED"
+  },
+  "scope": "reference"
+}

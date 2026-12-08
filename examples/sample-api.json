@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/payroll-runs",
+  "request": {
+    "period": "2026-12",
+    "pay_group": "HQ",
+    "rules_version": 7
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "APPROVED",
+    "version": 1
+  },
+  "example": "synthetic"
+}
